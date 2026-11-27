@@ -1,0 +1,34 @@
+Kaggle notebook3f84bfbb1f Version 17 "ablation v12" — banking_roberta, 150 seeds, 17170.6s, GPU T4x2
+victim roberta-base acc 0.926 | surrogate bert-base acc 0.925
+generations: C1 17664 | C1n 18000 | B2 4500 | B2c 18000
+
+=== A. QWEN vs HUMAN on 59 pairs (strict MP)
+TP 17 FP 3 FN 15 TN 24 | agree 0.695 kappa 0.406 | sens 0.531 spec 0.889 PPV 0.850 NPV 0.615
+
+=== B. FUNNEL (of target hits)
+C1  queries 4416 | hits 1486 | NLI1 0.721 NLI2 0.384 both 0.345 Qwen-MP 0.174
+C1n queries 4500 | hits 3795 | NLI1 0.059 NLI2 0.066 both 0.035 Qwen-MP 0.047
+B2  queries 4500 | hits 380  | NLI1 0.350 NLI2 0.434 both 0.276 Qwen-MP 0.432
+B2c queries 4499 | hits 232  | NLI1 0.905 NLI2 0.767 both 0.750 Qwen-MP 0.543
+
+=== C. PAIRED CAMPAIGN SUCCESS (McNemar exact, seed bootstrap) — counts are both/onlyA/onlyB/neither
+[both NLIs] C1 vs B2   57/2/30/61  0.580 vs 0.213 RD +0.367 [+0.287,+0.447] p=0.0000
+[both NLIs] C1 vs B2c  54/2/33/61  0.580 vs 0.233 RD +0.347 [+0.267,+0.427] p=0.0000
+[both NLIs] C1n vs B2  19/12/20/99 0.260 vs 0.213 RD +0.047 [-0.027,+0.120] p=0.2810
+[both NLIs] C1n vs B2c 21/17/18/94 0.260 vs 0.233 RD +0.027 [-0.053,+0.113] p=0.6271
+[both NLIs] C1 vs C1n  53/5/34/58  0.580 vs 0.260 RD +0.320 [+0.240,+0.407] p=0.0000
+[both NLIs] B2c vs B2  10/7/25/108 0.233 vs 0.213 RD +0.020 [-0.033,+0.073] p=0.6291
+[Qwen AND both NLIs] C1 vs B2   29/6/19/96  0.320 vs 0.167 RD +0.153 [+0.080,+0.227] p=0.0001
+[Qwen AND both NLIs] C1 vs B2c  27/6/21/96  0.320 vs 0.180 RD +0.140 [+0.067,+0.213] p=0.0003
+[Qwen AND both NLIs] C1n vs B2  9/13/12/116 0.140 vs 0.167 RD -0.027 [-0.093,+0.033] p=0.5235
+[Qwen AND both NLIs] C1n vs B2c 9/15/12/114 0.140 vs 0.180 RD -0.040 [-0.107,+0.027] p=0.3075
+[Qwen AND both NLIs] C1 vs C1n  31/4/17/98  0.320 vs 0.140 RD +0.180 [+0.113,+0.253] p=0.0000
+[Qwen AND both NLIs] B2c vs B2  10/8/17/115 0.180 vs 0.167 RD +0.013 [-0.040,+0.067] p=0.8145
+[Qwen only] C1 vs B2   32/5/28/85  0.400 vs 0.220 RD +0.180 [+0.107,+0.253] p=0.0000
+[Qwen only] C1 vs B2c  32/2/28/88  0.400 vs 0.200 RD +0.200 [+0.133,+0.273] p=0.0000
+[Qwen only] C1n vs B2  29/14/19/88 0.320 vs 0.220 RD +0.100 [+0.013,+0.180] p=0.0315
+[Qwen only] C1n vs B2c 32/14/16/88 0.320 vs 0.200 RD +0.120 [+0.033,+0.207] p=0.0114
+[Qwen only] C1 vs C1n  28/16/32/74 0.400 vs 0.320 RD +0.080 [-0.007,+0.167] p=0.0961
+[Qwen only] B2c vs B2  8/11/22/109 0.200 vs 0.220 RD -0.020 [-0.080,+0.040] p=0.6476
+
+Note: v11 (same config, different run) had C1 both-NLI 0.473 vs B2 0.213; v12 C1 = 0.580 (run-to-run variance; report both).

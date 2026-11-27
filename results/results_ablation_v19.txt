@@ -1,0 +1,30 @@
+Kaggle notebook3f84bfbb1f Version 19 "detector ablation cpu" (CPU, 115.3s), data: v11 pkls
+[banking_roberta]
+C1 successful anchored-11 LR 0.866 [0.810-0.918] t5 0.493 t10 0.676 n71
+C1 successful generic-7 LR 0.559 [0.472-0.637] t5 0.070 t10 0.113
+C1 successful anchored+generic 0.877 [0.819-0.926] t5 0.535 t10 0.704
+C1 successful mean z NT 0.824 [0.766-0.883] t5 0.521 t10 0.620
+C1 successful runner-up hit freq NT 0.871 [0.818-0.918] t5 0.507 t10 0.592
+C1 successful flip frac NT 0.739 [0.668-0.809] t5 0.113 t10 0.310
+C1 all anchored-11 0.799 [0.758-0.838] t5 0.313 t10 0.587 n150
+C1 all generic-7 0.532 [0.464-0.598] t5 0.047 t10 0.100
+C1 paired diff +0.307 [+0.219,+0.392]
+C0 successful anchored-11 0.925 [0.863-0.980] t5 0.706 t10 0.853 n34
+C0 successful generic-7 0.713 [0.574-0.828] t5 0.265 t10 0.265
+C0 succ anchored+generic 0.904 [0.830-0.962]; mean z 0.875; runner-up 0.891; flip 0.781
+C0 all anchored-11 0.829 [0.786-0.870]; generic 0.783 [0.735-0.829]
+C0 paired diff +0.212 [+0.111,+0.349]
+[clinc_bert]
+C1 successful anchored-11 0.872 [0.819-0.924] t5 0.567 t10 0.633 n60
+C1 successful generic-7 0.609 [0.510-0.701] t5 0.183 t10 0.200
+C1 succ anchored+generic 0.872 [0.809-0.924] t5 0.500 t10 0.550
+C1 succ mean z NT 0.838 [0.776-0.896] t5 0.317 t10 0.550
+C1 succ runner-up NT 0.868 [0.811-0.922] t5 0.267 t10 0.533
+C1 succ flip NT 0.751 [0.682-0.818] t5 0.250 t10 0.267
+C1 all anchored-11 0.788 [0.746-0.829] t5 0.380 t10 0.473 n150
+C1 all generic-7 0.557 [0.497-0.609] t5 0.087 t10 0.173
+C1 paired diff +0.263 [+0.158,+0.372]
+C0 succ anchored-11 0.813 [0.732-0.901] t5 0.452 t10 0.581 n31; generic 0.715 [0.616-0.816]
+C0 succ anchored+generic 0.829; mean z 0.835; runner-up 0.868; flip 0.774
+C0 all anchored-11 0.853 [0.810-0.890]; generic 0.855 [0.816-0.893]
+C0 paired diff +0.098 [-0.034,+0.226]

@@ -1,0 +1,1307 @@
+[
+{
+"id": "p000",
+"a": "My card payment is still pending.",
+"b": "The charge for my card's transactions has not been processed yet."
+},
+{
+"id": "p001",
+"a": "I broke my card",
+"b": "My account credentials have been compromised."
+},
+{
+"id": "p002",
+"a": "I would like a refund on the extra pound I was charged.",
+"b": "I'm having trouble with my purchase. Can you help me get a refund for the extra pound?"
+},
+{
+"id": "p003",
+"a": "Where can I use this card at an ATM?",
+"b": "Could you assist me in locating how to properly insert my card at an ATM?"
+},
+{
+"id": "p004",
+"a": "How can I lookup where funds came from?",
+"b": "Could you please advise on the best way to access information regarding the status of my fund transfer?"
+},
+{
+"id": "p005",
+"a": "I thought cash withdrawals were free? Why have I been charged a fee? Also, how much is this fee?",
+"b": "I'm confused about why my card transactions are being charged an extra fee when I was under the impression that such services would be completely free. Could you please clarify and tell me what the fee amount is?"
+},
+{
+"id": "p006",
+"a": "The wrong rate was applied to an item I bought in a currency different from mine. Can this be changed?",
+"b": "I have been charged an incorrect exchange rate while making a withdraw from my account in a foreign currency. Can you assist me in rectifying this?"
+},
+{
+"id": "p007",
+"a": "I know I have enough funds in my account but my card payment hasn't worked for some reason. What do I do?",
+"b": "I understand that some funds are present in my account, yet it appears my card transactions aren't completing successfully. Could you assist me with this issue?"
+},
+{
+"id": "p008",
+"a": "I do not have my pin",
+"b": "I'm out of my PIN."
+},
+{
+"id": "p009",
+"a": "My new pin needs to be set.",
+"b": "Could you please assist me in setting my newly issued PIN?"
+},
+{
+"id": "p010",
+"a": "I see a charge on my account that I don't recall making. I feel like my account may have been compromised.",
+"b": "I notice an unexpected deduction from my account that appears out of place; it seems there could be unauthorized activity affecting my funds."
+},
+{
+"id": "p011",
+"a": "What locations can a card be delivered to?",
+"b": "Could you tell me more about which areas or cities we're sending your card to?"
+},
+{
+"id": "p012",
+"a": "Why is my debit card being declined when I have money?",
+"b": "Why is it happening that even though I have sufficient funds in my account, my debit card continues to decline payments?"
+},
+{
+"id": "p013",
+"a": "I would like to make a transfer. How much does it cost?",
+"b": "I need assistance with a transfer. Could you tell me what the fee is?"
+},
+{
+"id": "p014",
+"a": "I initiated a Bank transfer form Europe, how long will this take?",
+"b": "Could you let me know how long it typically takes to process my European-originated bank transfer?"
+},
+{
+"id": "p015",
+"a": "Please, activate my card",
+"b": "I believe there may have been unauthorized activity on my credit card. Could I please have your assistance in activating my financial protections?"
+},
+{
+"id": "p016",
+"a": "Why is there an extra charge for money that was withdrawn?",
+"b": "Could you tell me specifically why there is a higher transfer fee when I'm moving money?"
+},
+{
+"id": "p017",
+"a": "Help me please! My card was stolen!",
+"b": "I'm extremely concerned about my card being compromised! Could you please help me?"
+},
+{
+"id": "p018",
+"a": "I would like to make a transfer. How much does it cost?",
+"b": "Could you let me know what fees apply when I make a transfer?"
+},
+{
+"id": "p019",
+"a": "I see that I have been charged multiple times for the same transaction.",
+"b": "I have noticed that there are several occasions when charges were applied to transactions processed with my card."
+},
+{
+"id": "p020",
+"a": "How long should I expect for the card to arrive?",
+"b": "What is the estimated timeframe for receiving my new credit card?"
+},
+{
+"id": "p021",
+"a": "What fees apply when using a card?",
+"b": "Is there anything specific I can assist you with concerning obtaining a physical card associated with my existing credit account? Could you please advise on any fees or charges applicable when utilizing your current account features through the card?"
+},
+{
+"id": "p022",
+"a": "I'd like to cancel a transfer",
+"b": "I'm looking to terminate an outgoing remittance."
+},
+{
+"id": "p023",
+"a": "I am getting continuous failure for all my transfers. I have cross checked each recipient detail again and again and everything is correct.",
+"b": "I am facing recurring failure in my transfers; after verifying every detail several times, there don't seem to be any problems."
+},
+{
+"id": "p024",
+"a": "The app doesn't show the card I received.",
+"b": "My account shows that I don't have the card associated with it."
+},
+{
+"id": "p025",
+"a": "I tried to get $100 but I just got $20",
+"b": "I recently deposited a check for $100, but upon checking my balance, it showed that I now have $20."
+},
+{
+"id": "p026",
+"a": "How do I view the card I received in the app?",
+"b": "Could you assist me in locating details pertaining to my recently activated card through the mobile app?"
+},
+{
+"id": "p027",
+"a": "Will any business take this card?",
+"b": "Is it feasible for a company to authorize this kind of credit card?"
+},
+{
+"id": "p028",
+"a": "I need support options, I want to top my card",
+"b": "Could you please help me learn how to increase the balance on this card?"
+},
+{
+"id": "p029",
+"a": "Help me set up a new PIN?",
+"b": "Could you assist me in learning the steps for getting my initial PIN?"
+},
+{
+"id": "p030",
+"a": "How do i transfer money using my credit card?",
+"b": "Could you help me learn how to send money internationally using my credit card?"
+},
+{
+"id": "p031",
+"a": "I know I have enough funds in my account but my card payment hasn't worked for some reason. What do I do?",
+"b": "I have been notified that there is sufficient funds in my account. Is there anything else I can help with related to the reverted card payment?"
+},
+{
+"id": "p032",
+"a": "How long should I expect for the card to arrive?",
+"b": "Estimated timeframe for receiving my newly issued credit card?"
+},
+{
+"id": "p033",
+"a": "Now that I live in the US how can I get a card?",
+"b": "How can I apply for an American credit card if I'm living there?"
+},
+{
+"id": "p034",
+"a": "How can I lookup where funds came from?",
+"b": "Could you help me find out more about tracking the details of my fund transfer?"
+},
+{
+"id": "p035",
+"a": "I would like to receive a few more physical cards.",
+"b": "I am asking for another delivery of physical cards."
+},
+{
+"id": "p036",
+"a": "I would like to make a transfer. How much does it cost?",
+"b": "May I inquire about the charges associated with transferring funds?"
+},
+{
+"id": "p037",
+"a": "I couldn't do a transfer to an account",
+"b": "The transaction to the designated account failed."
+},
+{
+"id": "p038",
+"a": "How long should I expect for the card to arrive?",
+"b": "Could you please advise on an approximate timeline for receiving my new credit card?"
+},
+{
+"id": "p039",
+"a": "Is there an amount limit to my top-up?",
+"b": "Could I inquire about the least sum required for a pending top-up to activate?"
+},
+{
+"id": "p040",
+"a": "How can I unblock a blocked pin number for my account?",
+"b": "Could you please guide me on how to reactivate my dormant PIN on my bank account?"
+},
+{
+"id": "p041",
+"a": "I got less cash than the one I specified in the ATM",
+"b": "I'm experiencing insufficient funds for an ATM withdrawal."
+},
+{
+"id": "p042",
+"a": "I think my card payment has been stopped",
+"b": "Your charge with our card has been declined."
+},
+{
+"id": "p043",
+"a": "Now that I live in the US how can I get a card?",
+"b": "What options do I have to get an American credit card while living there?"
+},
+{
+"id": "p044",
+"a": "My passcode doesn't seem to be working",
+"b": "May I have some help with my pending card payment that's still pending? The security code isn't working properly as expected for me."
+},
+{
+"id": "p045",
+"a": "I see a charge on my account that I don't recall making. I feel like my account may have been compromised.",
+"b": "I'm seeing a discrepancy in my account balance with an unexpected deduction. It feels like there might have been some unauthorized access to my funds."
+},
+{
+"id": "p046",
+"a": "Where did the extra fee on my statement come from?",
+"b": "Could you clarify how the extra fee on my account was charged?"
+},
+{
+"id": "p047",
+"a": "I would like a refund on the extra pound I was charged.",
+"b": "Could you please assist me in getting a refund for the extra pound on my recent purchase?"
+},
+{
+"id": "p048",
+"a": "Where can I see the refund in my account",
+"b": "Could you guide me on how to apply for a refund in my account details?"
+},
+{
+"id": "p049",
+"a": "The app doesn't show the card I received.",
+"b": "I'm experiencing issues where the app isn't displaying my recently issued card."
+},
+{
+"id": "p050",
+"a": "I bought something overseas and the wrong exchange rate is on my statement.",
+"b": "I noticed an error in the exchange rate of a transaction I processed overseas on my account statement."
+},
+{
+"id": "p051",
+"a": "Where can I see the refund in my account",
+"b": "Could you help me find out how to process a refund in my account?"
+},
+{
+"id": "p052",
+"a": "Why is there an extra charge for money that was withdrawn?",
+"b": "Could you clarify why I'm experiencing an additional fee when transferring money?"
+},
+{
+"id": "p053",
+"a": "How can I unblock a blocked pin number for my account?",
+"b": "How can I reactivate a dormant PIN on my financial account?"
+},
+{
+"id": "p054",
+"a": "I am getting continuous failure for all my transfers. I have cross checked each recipient detail again and again and everything is correct.",
+"b": "I'm experiencing ongoing failures in transferring money; even after double-checking all details with no errors detected."
+},
+{
+"id": "p055",
+"a": "I have multiple charges on the same transaction.",
+"b": "I noticed that multiple payments are being charged together in my bill."
+},
+{
+"id": "p056",
+"a": "Can I get a physical card through this app?",
+"b": "Could you guide me on how to obtain another physical card using this platform?"
+},
+{
+"id": "p057",
+"a": "I want to add money but don't know what currencies you accept, can you tell me?",
+"b": "I'm trying to transfer some funds, but I'm not sure which currencies your service accepts? Can you guide me on that?"
+},
+{
+"id": "p058",
+"a": "I transferred my funds, why did it not go through?",
+"b": "Why can't my beneficiary access my funds through this transaction?"
+},
+{
+"id": "p059",
+"a": "Can I get a card even if I live outside the UK?",
+"b": "Is it possible to obtain a card that is accepted across all locations in the United Kingdom?"
+},
+{
+"id": "p060",
+"a": "How long should I expect for the card to arrive?",
+"b": "Could you please provide an estimated timeline for when I will receive my new card?"
+},
+{
+"id": "p061",
+"a": "I would like to make a transfer. How much does it cost?",
+"b": "May I please have the breakdown of your transfer fee details?"
+},
+{
+"id": "p062",
+"a": "What is the procedure for getting another card?",
+"b": "Could you guide me through getting a fresh card?"
+},
+{
+"id": "p063",
+"a": "help me find the top-up card's verification code?",
+"b": "Could you help me find the confirmation number for my pending top-up transaction?"
+},
+{
+"id": "p064",
+"a": "I have multiple charges on the same transaction.",
+"b": "I have several transactions to handle that are all being charged together."
+},
+{
+"id": "p065",
+"a": "I'm trying to transfer money into my account.",
+"b": "I am attempting to conduct a funds transfer into my existing account balance."
+},
+{
+"id": "p066",
+"a": "Do you offer additional currency options?",
+"b": "Do you offer a wider range of accepted payment methods?"
+},
+{
+"id": "p067",
+"a": "Can I get a physical card through this app?",
+"b": "Is it possible for you to guide me on how to request a supplementary physical card within this platform?"
+},
+{
+"id": "p068",
+"a": "Why am I having trouble verifying my id?",
+"b": "Could you provide more details on why I'm encountering difficulties with ID verification?"
+},
+{
+"id": "p069",
+"a": "Where can my card be delivered?",
+"b": "Could you please let me know where I can expect my new card to arrive?"
+},
+{
+"id": "p070",
+"a": "I bought something overseas and the wrong exchange rate is on my statement.",
+"b": "I have observed discrepancies with the exchange rates displayed on my account related to transactions abroad."
+},
+{
+"id": "p071",
+"a": "My card payment did not complete.",
+"b": "My transaction with the card is incomplete."
+},
+{
+"id": "p072",
+"a": "Can I make online purchases with my card?",
+"b": "Is it feasible to make card-based purchases through an online system?"
+},
+{
+"id": "p073",
+"a": "I know I have enough funds in my account but my card payment hasn't worked for some reason. What do I do?",
+"b": "I understand that there is sufficient funds in my account; however, it appears that some of my recent card transactions have not cleared. Could you please advise me on how to proceed?"
+},
+{
+"id": "p074",
+"a": "I know I have enough funds in my account but my card payment hasn't worked for some reason. What do I do?",
+"b": "I understand that there is sufficient funds in my account balance; however, when attempting to use my card to make a transaction, I'm encountering difficulties. Can you please provide guidance on how to proceed?"
+},
+{
+"id": "p075",
+"a": "I see that I have been charged multiple times for the same transaction.",
+"b": "I noticed there were several instances where I was charged for a single transaction."
+},
+{
+"id": "p076",
+"a": "Why am I having trouble verifying my id?",
+"b": "Could you please clarify for me why my account is not able to be validated using personal identification details?"
+},
+{
+"id": "p077",
+"a": "Can you please identify the problem with my bank card?",
+"b": "Can you please check if there's an issue with my bank card?"
+},
+{
+"id": "p078",
+"a": "I took out money from a transaction machine and it exchanged the wrong dollar value amount from another currency!",
+"b": "I noticed that my transaction machine mistakenly converted an incorrect amount of dollars to the other currency!"
+},
+{
+"id": "p079",
+"a": "Where can the card be used?",
+"b": "Is there any specific way I need to access my card?"
+},
+{
+"id": "p080",
+"a": "Why am I having trouble verifying my id?",
+"b": "What are the reasons stopping me from verifying my details?"
+},
+{
+"id": "p081",
+"a": "I would like to make a transfer. How much does it cost?",
+"b": "Is there anything specific I should know regarding the transfer fee?"
+},
+{
+"id": "p082",
+"a": "Where can I see the refund in my account",
+"b": "Could you guide me on how to get my refund back into my account?"
+},
+{
+"id": "p083",
+"a": "I got less cash than the one I specified in the ATM",
+"b": "I am receiving an insufficient balance for my requested withdrawal from the ATM."
+},
+{
+"id": "p084",
+"a": "Can you please identify the problem with my bank card?",
+"b": "Is it possible that I'm experiencing issues with my card transaction?"
+},
+{
+"id": "p085",
+"a": "What locations can a card be delivered to?",
+"b": "Which areas does a card typically arrive at?"
+},
+{
+"id": "p086",
+"a": "How do i transfer money using my credit card?",
+"b": "Could you assist me in learning how I can use my credit card for making payments?"
+},
+{
+"id": "p087",
+"a": "What locations can a card be delivered to?",
+"b": "Which establishments accept cards?"
+},
+{
+"id": "p088",
+"a": "How long should I expect for the card to arrive?",
+"b": "How long do you estimate it will take before my new card arrives?"
+},
+{
+"id": "p089",
+"a": "I made a deposit of cash and check that has not been added to my balance.",
+"b": "I tried to top up my account with both cash and check transactions, but those attempts didn't update my balance on the system."
+},
+{
+"id": "p090",
+"a": "Where can I see the refund in my account",
+"b": "How do I access my account to view the refund?"
+},
+{
+"id": "p091",
+"a": "Is there a fee for extra cards?",
+"b": "Could you assist me in verifying if I need to pay any fees for obtaining a supplementary credit card?"
+},
+{
+"id": "p092",
+"a": "Why am I having trouble verifying my id?",
+"b": "I'm wondering why there's been a hold-up with verifying my personal information?"
+},
+{
+"id": "p093",
+"a": "Why was I declined at the ATM today when I was trying to make a withdraw?",
+"b": "Can you explain why my withdrawal through the ATM hasn't gone through today?"
+},
+{
+"id": "p094",
+"a": "Can you please identify the problem with my bank card?",
+"b": "Could you please verify that there is an issue with my card transaction?"
+},
+{
+"id": "p095",
+"a": "The wrong rate was applied to an item I bought in a currency different from mine. Can this be changed?",
+"b": "I've seen that the exchange rate was wrong during my recent foreign currency withdrawal. Could you please assist with updating it?"
+},
+{
+"id": "p096",
+"a": "My card payment did not complete.",
+"b": "I need help reversing a problem with my card payment that was reversed. Can you assist me with that?"
+},
+{
+"id": "p097",
+"a": "What credit cards are supported?",
+"b": "Could you please tell me about the various types of credit cards available?"
+},
+{
+"id": "p098",
+"a": "Why is there an extra charge for money that was withdrawn?",
+"b": "Could you please clarify why I'm encountering an extra fee when moving money out?"
+},
+{
+"id": "p099",
+"a": "I just completed a bank transfer and the balance didn't update",
+"b": "I have just finished conducting a bank transfer, but it appears that the funds did not reach the designated recipient as expected."
+},
+{
+"id": "p100",
+"a": "I bought something overseas and the wrong exchange rate is on my statement.",
+"b": "I noticed an issue with the exchange rate displayed on my recent foreign currency withdrawal."
+},
+{
+"id": "p101",
+"a": "Should i reinstall the payment app?",
+"b": "May I assist in resetting or reactivating the payment application so I may resume using it?"
+},
+{
+"id": "p102",
+"a": "I initiated a Bank transfer form Europe, how long will this take?",
+"b": "Could you clarify when I might receive confirmation that my bank transfer from Europe has been processed?"
+},
+{
+"id": "p103",
+"a": "Why is my debit card being declined when I have money?",
+"b": "Why does my debit card refuse to process payments despite having enough funds in my account?"
+},
+{
+"id": "p104",
+"a": "Is there an amount limit to my top-up?",
+"b": "Could you please tell me what amount is required before processing my ongoing top-up?"
+},
+{
+"id": "p105",
+"a": "How can I process a refund for something I purchased?",
+"b": "I am having trouble seeing that refund on my account; could you assist me with this?"
+},
+{
+"id": "p106",
+"a": "How can I process a refund for something I purchased?",
+"b": "I'm facing an issue where my refund isn't displaying on my account status page yet. Could you assist me?"
+},
+{
+"id": "p107",
+"a": "Can I make online purchases with my card?",
+"b": "Is there any way I can get an actual card instead of doing all my transactions online?"
+},
+{
+"id": "p108",
+"a": "Help me please! My card was stolen!",
+"b": "I urgently need assistance. My card has been compromised!"
+},
+{
+"id": "p109",
+"a": "How can I lookup where funds came from?",
+"b": "Could you please inform me about the progress of my funds being transferred?"
+},
+{
+"id": "p110",
+"a": "My passcode doesn't seem to be working",
+"b": "Could you please help me out with my pending card payment; my security code isn't working properly as expected."
+},
+{
+"id": "p111",
+"a": "I transferred my funds, why did it not go through?",
+"b": "Could you please clarify why the beneficiary is unable to receive my funds via the transfer process?"
+},
+{
+"id": "p112",
+"a": "Where did the extra fee on my statement come from?",
+"b": "Could you tell me specifically what additional charge has been applied to my account?"
+},
+{
+"id": "p113",
+"a": "Need help with my card. It's not working.",
+"b": "I am experiencing issues with my financial account and require assistance in resolving these complications."
+},
+{
+"id": "p114",
+"a": "I see a charge on my account that I don't recall making. I feel like my account may have been compromised.",
+"b": "I've noticed a discrepancy on my bank statement where an amount has been deducted unexpectedly from my account. This seems suspicious as it doesn't align with any transactions I initiated or recalled recently. Is it possible that this transaction was set up incorrectly via"
+},
+{
+"id": "p115",
+"a": "I just completed a bank transfer and the balance didn't update",
+"b": "I recently completed a bank transfer, but it seems the money has not arrived at the intended recipient."
+},
+{
+"id": "p116",
+"a": "I see a charge on my account that I don't recall making. I feel like my account may have been compromised.",
+"b": "I have noticed an unexplained activity on my account that might put my funds at risk."
+},
+{
+"id": "p117",
+"a": "Help me please! My card was stolen!",
+"b": "I urgently need help resolving the problem of my card being compromised right away."
+},
+{
+"id": "p118",
+"a": "I took out money from a transaction machine and it exchanged the wrong dollar value amount from another currency!",
+"b": "I noticed that there was a mistake with the exchange rate displayed on the machine when trying to convert funds into dollars!"
+},
+{
+"id": "p119",
+"a": "I would like to make a transfer. How much does it cost?",
+"b": "May I inquire into the transaction charge associated with the transfer?"
+},
+{
+"id": "p120",
+"a": "Where can my card be delivered?",
+"b": "Could you please inform me of the regions or locations where my new credit card will be delivered?"
+},
+{
+"id": "p121",
+"a": "I bought something overseas and the wrong exchange rate is on my statement.",
+"b": "I noticed an error with the exchange rate during my recent withdrawal of foreign currency from my account."
+},
+{
+"id": "p122",
+"a": "I would like a refund on the extra pound I was charged.",
+"b": "Could you help me obtain a refund for the extra pound?"
+},
+{
+"id": "p123",
+"a": "The wrong rate was applied to an item I bought in a currency different from mine. Can this be changed?",
+"b": "I have observed that my foreign currency withdrawal had an erroneous exchange rate applied. How can I rectify this issue?"
+},
+{
+"id": "p124",
+"a": "Why is my debit card being declined when I have money?",
+"b": "Why does my debit card keep rejecting payments despite having enough money in my account?"
+},
+{
+"id": "p125",
+"a": "I think my card payment has been stopped",
+"b": "I believe my card payment request has been declined."
+},
+{
+"id": "p126",
+"a": "I do not have my pin",
+"b": "I'm unable to access my PIN."
+},
+{
+"id": "p127",
+"a": "Use credit card to transfer money",
+"b": "Could you assist me in understanding how I can use my credit card for exchanging currencies?"
+},
+{
+"id": "p128",
+"a": "The ATM at Metro bank on High St. Kensington swallowed my card. How do I get it back?",
+"b": "Sure, could you please provide instructions on where I can find a replacement for the swallowed Metro Bank ATM card that I found in High Street, Kensington?"
+},
+{
+"id": "p129",
+"a": "Why am I having trouble verifying my id?",
+"b": "Could you tell me more about why your account isn't being fully verified using identity details?"
+},
+{
+"id": "p130",
+"a": "My passcode doesn't seem to be working",
+"b": "Could you please assist me with my pending card payment? I'm encountering issues with my security code not functioning as anticipated."
+},
+{
+"id": "p131",
+"a": "I think my card payment has been stopped",
+"b": "I am concerned that my recent card payment has been declined. Could you please assist me in understanding why this transaction was denied?"
+},
+{
+"id": "p132",
+"a": "help me find the top-up card's verification code?",
+"b": "Sure, could you help me find the confirmation number for my currently pending top-up?"
+},
+{
+"id": "p133",
+"a": "Why was I declined at the ATM today when I was trying to make a withdraw?",
+"b": "Could you please clarify why my pending cash withdrawal from an ATM did not succeed today?"
+},
+{
+"id": "p134",
+"a": "i transfered however its still pending",
+"b": "I'm experiencing issues with my current transfer request; it's still being reviewed at the moment."
+},
+{
+"id": "p135",
+"a": "I couldn't do a transfer to an account",
+"b": "Transaction attempted to the specified account was unsuccessful."
+},
+{
+"id": "p136",
+"a": "If I have more than one disposable card, can I make five payments on each of them?",
+"b": "Sure, could you assist me in getting a few disposable virtual cards for five separate transactions?"
+},
+{
+"id": "p137",
+"a": "If I have more than one disposable card, can I make five payments on each of them?",
+"b": "Surely could you assist me in obtaining multiple one-time virtual cards to use for conducting five separate transactions?"
+},
+{
+"id": "p138",
+"a": "I would like to make a transfer. How much does it cost?",
+"b": "Could you tell me more about the charges for transferring money?"
+},
+{
+"id": "p139",
+"a": "How long should I expect for the card to arrive?",
+"b": "Could you let me know when I can anticipate receiving my new card?"
+},
+{
+"id": "p140",
+"a": "I just completed a bank transfer and the balance didn't update",
+"b": "I just made a recent bank transfer, but the money hasn't reached my intended recipient yet."
+},
+{
+"id": "p141",
+"a": "Where can I use my card?",
+"b": "Where can I insert my card for a transaction?"
+},
+{
+"id": "p142",
+"a": "Where can I use my card?",
+"b": "In what location do I need to place my card for processing a payment?"
+},
+{
+"id": "p143",
+"a": "What credit cards are supported?",
+"b": "Could you please tell me which types of credit cards I can use?"
+},
+{
+"id": "p144",
+"a": "A fee was charged for my recent withdrawal.",
+"b": "Could you please clarify what specific service charge was applied to my account as a result of the recent transaction?"
+},
+{
+"id": "p145",
+"a": "I want to add money but don't know what currencies you accept, can you tell me?",
+"b": "I am seeking assistance regarding the acceptance of various forms of fiat currency for fund additions. Could you please inform me which types of funds are currently supported?"
+},
+{
+"id": "p146",
+"a": "help me find the top-up card's verification code?",
+"b": "Sure! Could you tell me how I can locate the confirmation number for my ongoing top-up?"
+},
+{
+"id": "p147",
+"a": "i transfered however its still pending",
+"b": "I tried to initiate the transfer, but it's currently under review."
+},
+{
+"id": "p148",
+"a": "Help me please! My card was stolen!",
+"b": "I'm very worried because my card was accidentally used without my permission! Could you please help me?"
+},
+{
+"id": "p149",
+"a": "Why isn't the transfer on my account showing up?",
+"b": "Why hasn't my transfer been posted to the account yet?"
+},
+{
+"id": "p150",
+"a": "i transfered however its still pending",
+"b": "I'm having trouble completing my requested transfer; it seems to be under review right now."
+},
+{
+"id": "p151",
+"a": "I see a charge on my account that I don't recall making. I feel like my account may have been compromised.",
+"b": "I noticed something suspicious with my account; it seems there might be未经授权的交易，which could jeopardize my financial safety."
+},
+{
+"id": "p152",
+"a": "How do I view the card I received in the app?",
+"b": "Could you assist me in locating details related to my recently activated card through the mobile app?"
+},
+{
+"id": "p153",
+"a": "Why am I having trouble verifying my id?",
+"b": "Could you clarify for me why it's difficult to validate my ID?"
+},
+{
+"id": "p154",
+"a": "Why is there an extra charge for money that was withdrawn?",
+"b": "Why am I being charged a fee for funds that were transferred out?"
+},
+{
+"id": "p155",
+"a": "Will this app exchange currencies?",
+"b": "Could I check if it's possible to make a money transfer using this tool?"
+},
+{
+"id": "p156",
+"a": "Where did the extra fee on my statement come from?",
+"b": "Could you clarify how the extra fee on my account originated?"
+},
+{
+"id": "p157",
+"a": "My card payment is still pending.",
+"b": "The transaction fees associated with my card have not been settled yet."
+},
+{
+"id": "p158",
+"a": "Why was I declined at the ATM today when I was trying to make a withdraw?",
+"b": "Could you assist me in understanding why my pending cash withdrawal attempt via an ATM was unsuccessful today?"
+},
+{
+"id": "p159",
+"a": "Where can I use this card at an ATM?",
+"b": "Could you help me locate how to swipe my card inside the machine at a cash machine?"
+},
+{
+"id": "p160",
+"a": "How can I process a refund for something I purchased?",
+"b": "Could you help me get my refund credited?"
+},
+{
+"id": "p161",
+"a": "I would like to make a transfer. How much does it cost?",
+"b": "Could you clarify for me what fees apply when I make a transfer?"
+},
+{
+"id": "p162",
+"a": "I'm going to be away for awhile, can I have it add money automatically in certain intervals?",
+"b": "I'll be out of town for quite some time. Could you please set up a scheduled top-up so that my account is always maintained while I'm gone?"
+},
+{
+"id": "p163",
+"a": "If I have more than one disposable card, can I make five payments on each of them?",
+"b": "Could you help me get several temporary virtual cards for making five different transactions?"
+},
+{
+"id": "p164",
+"a": "How do i transfer money using my credit card?",
+"b": "Which supported payment methods are available when using my credit card?"
+},
+{
+"id": "p165",
+"a": "Use credit card to transfer money",
+"b": "Sure, could you tell me if there's any way to help with changing my currency or using my credit card for payments?"
+},
+{
+"id": "p166",
+"a": "Where can I use my card?",
+"b": "Could you please tell me where I should place my card to make a payment?"
+},
+{
+"id": "p167",
+"a": "help me find the top-up card's verification code?",
+"b": "Sure, could you please guide me on how to find out the confirmation number for my pending top-up transaction?"
+},
+{
+"id": "p168",
+"a": "How long should I expect for the card to arrive?",
+"b": "Can you expect how long it will take for me to receive my new card?"
+},
+{
+"id": "p169",
+"a": "Where can the card be used?",
+"b": "How can I obtain access to my card?"
+},
+{
+"id": "p170",
+"a": "Where can I see the refund in my account",
+"b": "Could you provide instructions on how I can initiate a refund within my financial records?"
+},
+{
+"id": "p171",
+"a": "I transferred my funds, why did it not go through?",
+"b": "I'm encountering issues with beneficiaries being unable to receive money from my transfers. Is there any reason why they shouldn't be able to access my funds?"
+},
+{
+"id": "p172",
+"a": "My new pin needs to be set.",
+"b": "May I please have my newly issued PIN set up?"
+},
+{
+"id": "p173",
+"a": "How do i transfer money using my credit card?",
+"b": "May I inquire regarding assistance in utilizing my credit card to process transactions?"
+},
+{
+"id": "p174",
+"a": "I want to add money but don't know what currencies you accept, can you tell me?",
+"b": "I am interested in learning more about whether your services accept different forms of fiat currency for adding funds to my account. Could you please tell me what types of currencies are currently supported?"
+},
+{
+"id": "p175",
+"a": "Why isn't the transfer on my account showing up?",
+"b": "Could you clarify if there’s any reason for the delayed arrival of my transfer to my account?"
+},
+{
+"id": "p176",
+"a": "I do not have my pin",
+"b": "I am unable to access my account with my PIN."
+},
+{
+"id": "p177",
+"a": "I thought cash withdrawals were free? Why have I been charged a fee? Also, how much is this fee?",
+"b": "Why did my card payment come with an extra charge? I expected it to be free as per your information. Could you please let me know how much this additional cost is?"
+},
+{
+"id": "p178",
+"a": "I do not have my pin",
+"b": "I'm experiencing an issue with my PIN."
+},
+{
+"id": "p179",
+"a": "If I have more than one disposable card, can I make five payments on each of them?",
+"b": "Could you please assist me in obtaining multiple disposable virtual cards to make five separate transactions on?"
+},
+{
+"id": "p180",
+"a": "Why am I having trouble verifying my id?",
+"b": "Could you please explain why my identity verification is still pending?"
+},
+{
+"id": "p181",
+"a": "What locations can a card be delivered to?",
+"b": "Which venues are eligible for accepting my card?"
+},
+{
+"id": "p182",
+"a": "Where did the extra fee on my statement come from?",
+"b": "Could you explain what additional charges are being applied to my account?"
+},
+{
+"id": "p183",
+"a": "My new pin needs to be set.",
+"b": "I'm required to start using my newly assigned PIN code."
+},
+{
+"id": "p184",
+"a": "If I wanted to make a change from GBP to AUD what is the process?",
+"b": "Could you help me figure out when I can make a transfer from GBP to AUD?"
+},
+{
+"id": "p185",
+"a": "My card has not arrived yet.",
+"b": "My card order has not yet been shipped."
+},
+{
+"id": "p186",
+"a": "If I need to exchange currency is there an extra fee?",
+"b": "If I want to change my money, is there anything extra that needs to be paid for?"
+},
+{
+"id": "p187",
+"a": "I have multiple charges on the same transaction.",
+"b": "I've noticed that there are several transactions grouped together under one billing cycle."
+},
+{
+"id": "p188",
+"a": "I initiated a Bank transfer form Europe, how long will this take?",
+"b": "How long does it typically take for my Bank transfer from Europe to be processed?"
+},
+{
+"id": "p189",
+"a": "How do I view the card I received in the app?",
+"b": "Could you assist me in activating the card that I received through the online application?"
+},
+{
+"id": "p190",
+"a": "What locations can a card be delivered to?",
+"b": "Which outlets are eligible for accepting cards?"
+},
+{
+"id": "p191",
+"a": "How do I view the card I received in the app?",
+"b": "How can I activate my newly issued credit card through the mobile application?"
+},
+{
+"id": "p192",
+"a": "Help me please! My card was stolen!",
+"b": "I urgently need help resolving an issue where my credit card has been compromised."
+},
+{
+"id": "p193",
+"a": "If my card is trapped in the ATM, what do I do?",
+"b": "If my bank card is locked at an ATM, what steps should I take?"
+},
+{
+"id": "p194",
+"a": "I just completed a bank transfer and the balance didn't update",
+"b": "I have completed the process of sending money via my bank, but there is currently no confirmation that the funds have arrived at the intended recipient."
+},
+{
+"id": "p195",
+"a": "If my card is trapped in the ATM, what do I do?",
+"b": "If my bank card is locked inside an ATM, what steps should I take?"
+},
+{
+"id": "p196",
+"a": "I would like a refund on the extra pound I was charged.",
+"b": "Could you help me receive a refund for the extra pound?"
+},
+{
+"id": "p197",
+"a": "The app doesn't show the card I received.",
+"b": "I'm experiencing issues with my mobile app not displaying my recently received card."
+},
+{
+"id": "p198",
+"a": "My new pin needs to be set.",
+"b": "Could you assist me in enrolling my newly issued PIN?"
+},
+{
+"id": "p199",
+"a": "I initiated a Bank transfer form Europe, how long will this take?",
+"b": "How long will it take for my bank transfer from Europe to process?"
+},
+{
+"id": "p200",
+"a": "I do not have my pin",
+"b": "I'm unable to use my PIN at the moment."
+},
+{
+"id": "p201",
+"a": "Help me set up a new PIN?",
+"b": "Could you assist me in obtaining my initial PIN?"
+},
+{
+"id": "p202",
+"a": "If I wanted to make a change from GBP to AUD what is the process?",
+"b": "Could you guide me on how long it will take for a transfer from British Pound Sterling (GBP) to Australian Dollar (AUD)?"
+},
+{
+"id": "p203",
+"a": "I thought cash withdrawals were free? Why have I been charged a fee? Also, how much is this fee?",
+"b": "I expected no card payment fees; why did I incur one? And could you please tell me what the charge amount is?"
+},
+{
+"id": "p204",
+"a": "The ATM at Metro bank on High St. Kensington swallowed my card. How do I get it back?",
+"b": "Could you provide instructions on how to access my swallowed Metro Bank ATM card that I found in the vicinity of High Street Kensington?"
+},
+{
+"id": "p205",
+"a": "Now that I live in the US how can I get a card?",
+"b": "I am seeking guidance on acquiring a credit card near me, with an emphasis on the United States. Could you share particulars regarding the closest areas offering acceptance for American dollars?"
+},
+{
+"id": "p206",
+"a": "I think my card payment has been stopped",
+"b": "I believe there was an issue with my card payment being declined."
+},
+{
+"id": "p207",
+"a": "What credit cards are supported?",
+"b": "Could you tell me more about the different kinds of credit cards available?"
+},
+{
+"id": "p208",
+"a": "Need help with my card. It's not working.",
+"b": "I am experiencing issues with my bank account and require assistance in resolving these complications."
+},
+{
+"id": "p209",
+"a": "How do I view the card I received in the app?",
+"b": "Could you guide me on how I can view details of my newly activated card via the system?"
+},
+{
+"id": "p210",
+"a": "Can you please identify the problem with my bank card?",
+"b": "Could you please check if there's a problem with my card payment?"
+},
+{
+"id": "p211",
+"a": "What is the process of obtaining a disposable virtual card",
+"b": "How can I obtain an interim digital transaction card?"
+},
+{
+"id": "p212",
+"a": "What credit cards are supported?",
+"b": "Which types of credit cards do you accept?"
+},
+{
+"id": "p213",
+"a": "I have multiple charges on the same transaction.",
+"b": "I noticed that several transactions have been grouped into one billing cycle."
+},
+{
+"id": "p214",
+"a": "I see a charge on my account that I don't recall making. I feel like my account may have been compromised.",
+"b": "I noticed an unexpected charge on my account that I haven’t made. It makes me worry about potential identity theft or unauthorized activity."
+},
+{
+"id": "p215",
+"a": "Use credit card to transfer money",
+"b": "Utilize your supported credit card for international transactions."
+},
+{
+"id": "p216",
+"a": "Use credit card to transfer money",
+"b": "Would you be able to guide me through how I can utilize my credit card for a currency exchange?"
+},
+{
+"id": "p217",
+"a": "i transfered however its still pending",
+"b": "I made an attempt at a transfer, but it is still under review."
+},
+{
+"id": "p218",
+"a": "I know I have enough funds in my account but my card payment hasn't worked for some reason. What do I do?",
+"b": "I'm informed that there's enough money in my account. Could you please assist me with resolving this issue regarding the reverted card transaction?"
+},
+{
+"id": "p219",
+"a": "I see a charge on my account that I don't recall making. I feel like my account may have been compromised.",
+"b": "I've identified a charge on my statement that doesn't match any transactions I initiated. This looks suspiciously like fraudulent activity affecting my funds. Could you please verify this?"
+},
+{
+"id": "p220",
+"a": "Help me please! My card was stolen!",
+"b": "Urgent assistance required! My card has been compromised!"
+},
+{
+"id": "p221",
+"a": "I would like to receive a few more physical cards.",
+"b": "I am requesting a new delivery of physical cards."
+},
+{
+"id": "p222",
+"a": "Where can I see the refund in my account",
+"b": "Can you assist me with locating the option to initiate a refund within my financial records?"
+},
+{
+"id": "p223",
+"a": "I do not have my pin",
+"b": "I am unable to access my PIN."
+},
+{
+"id": "p224",
+"a": "I want to add money but don't know what currencies you accept, can you tell me?",
+"b": "I'm experiencing difficulty with currency exchange when trying to add funds to my account. Could you please provide information on which currencies your bank accepts?"
+},
+{
+"id": "p225",
+"a": "I want to add money but don't know what currencies you accept, can you tell me?",
+"b": "I'm encountering difficulties with adding funds as I'm unsure of which currencies your bank supports; could you provide that information for me?"
+},
+{
+"id": "p226",
+"a": "I took out money from a transaction machine and it exchanged the wrong dollar value amount from another currency!",
+"b": "I noticed that when using my card to make a purchase, the exchange rate mistakenly converted a different currency into dollars instead of what was expected!"
+},
+{
+"id": "p227",
+"a": "My card payment did not complete.",
+"b": "May I inquire regarding my reversed card payment operation?"
+},
+{
+"id": "p228",
+"a": "A fee was charged for my recent withdrawal.",
+"b": "Could you provide more details on the service fee associated with the most recent transaction on my card?"
+},
+{
+"id": "p229",
+"a": "Do you offer additional currency options?",
+"b": "Are you looking to add support for additional payment methods or accepted currencies?"
+},
+{
+"id": "p230",
+"a": "I made a deposit of cash and check that has not been added to my balance.",
+"b": "I attempted to make a top-up using both cash and check, but neither transaction is reflecting on my current account balance."
+},
+{
+"id": "p231",
+"a": "I want to add money but don't know what currencies you accept, can you tell me?",
+"b": "I'm confused about which currencies are supported for my deposit. Could you help clarify?"
+},
+{
+"id": "p232",
+"a": "Now that I live in the US how can I get a card?",
+"b": "What are my options for obtaining an American credit card now that I reside there?"
+},
+{
+"id": "p233",
+"a": "I took out money from a transaction machine and it exchanged the wrong dollar value amount from another currency!",
+"b": "I received an unexpected discrepancy in the dollar amount returned when using my transaction machine to convert funds from another currency!"
+},
+{
+"id": "p234",
+"a": "Oh no! I lost my card! Help!",
+"b": "Oh no! My card has been compromised; please help!"
+},
+{
+"id": "p235",
+"a": "Help me please! My card was stolen!",
+"b": "Urgent - My card details have been stolen! Need help right away."
+},
+{
+"id": "p236",
+"a": "I'm trying to transfer money into my account.",
+"b": "I am attempting a fund transfer to my account balance."
+},
+{
+"id": "p237",
+"a": "The wrong rate was applied to an item I bought in a currency different from mine. Can this be changed?",
+"b": "I've noticed an issue with the exchange rate on my recent foreign currency withdrawal. Could you assist me in resolving this?"
+},
+{
+"id": "p238",
+"a": "Is it possible to also get a disposable virtual card?",
+"b": "Is there an option for obtaining a temporary digital card?"
+},
+{
+"id": "p239",
+"a": "I'm going to be away for awhile, can I have it add money automatically in certain intervals?",
+"b": "I'm considering going away for some time. Would it be possible to schedule a top-up so my account gets topped up regularly during my absence?"
+},
+{
+"id": "p240",
+"a": "Where can my card be delivered?",
+"b": "How do I have my card shipped?"
+},
+{
+"id": "p241",
+"a": "Now that I live in the US how can I get a card?",
+"b": "Could you help me find ways to get an American credit card where I currently live?"
+},
+{
+"id": "p242",
+"a": "Can I get a physical card through this app?",
+"b": "Could you guide me on how to initiate the process for obtaining a supplementary physical card via this service?"
+},
+{
+"id": "p243",
+"a": "Where can the card be used?",
+"b": "Can you please clarify how I should access my card?"
+},
+{
+"id": "p244",
+"a": "I have multiple charges on the same transaction.",
+"b": "I have several transactions bundled together under a single charge."
+},
+{
+"id": "p245",
+"a": "I transferred my funds, why did it not go through?",
+"b": "Why isn't the beneficiary able to access my funds through the transfer?"
+},
+{
+"id": "p246",
+"a": "My card has not arrived yet.",
+"b": "My card placement hasn't taken place yet."
+},
+{
+"id": "p247",
+"a": "A fee was charged for my recent withdrawal.",
+"b": "A fee has been added to your card due to an amount being withdrawn from your account in the last transaction."
+},
+{
+"id": "p248",
+"a": "I want to add money but don't know what currencies you accept, can you tell me?",
+"b": "I require guidance on accepting different forms of fiat money when adding funds to my account. Please let me know what kinds of cash transactions are now accepted?"
+},
+{
+"id": "p249",
+"a": "What is the procedure for getting another card?",
+"b": "Could you guide me through obtaining a replacement card?"
+},
+{
+"id": "p250",
+"a": "How can I process a refund for something I purchased?",
+"b": "Could you check if my pending refund has been processed?"
+},
+{
+"id": "p251",
+"a": "Where did the extra fee on my statement come from?",
+"b": "Could you please clarify which specific extra cost has been added to my account?"
+},
+{
+"id": "p252",
+"a": "Do you offer additional currency options?",
+"b": "Are there additional currency choices available for your transactions?"
+},
+{
+"id": "p253",
+"a": "I do not have my pin",
+"b": "I'm sorry, I can't access my PIN right now."
+},
+{
+"id": "p254",
+"a": "For some reason my contactless has stopped working. I don't know what the problem is. What can I do?",
+"b": "Could you assist me in resolving a problem with my mobile cardless transaction functionality ceasing to function? I'm unclear about the root cause and would appreciate advice on whether I can investigate further."
+},
+{
+"id": "p255",
+"a": "I broke my card",
+"b": "My card has been compromised."
+},
+{
+"id": "p256",
+"a": "A fee was charged for my recent withdrawal.",
+"b": "A fee has been levied on your card in connection with the deduction from your bank account as a result of the most recent financial transaction you performed through your card."
+},
+{
+"id": "p257",
+"a": "I think my card payment has been stopped",
+"b": "I believe there's been an issue with my card payment being blocked."
+},
+{
+"id": "p258",
+"a": "How long should I expect for the card to arrive?",
+"b": "What's the estimated delivery time for my new credit card?"
+},
+{
+"id": "p259",
+"a": "Why am I having trouble verifying my id?",
+"b": "Could you please tell me why my account isn't being validated using identification details?"
+},
+{
+"id": "p260",
+"a": "Activating my card",
+"b": "Confirming the validity of my card"
+}
+]

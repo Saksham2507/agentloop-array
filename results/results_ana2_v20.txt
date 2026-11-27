@@ -1,0 +1,14 @@
+Kaggle notebook3f84bfbb1f Version 20 "reference+online ana2" (CPU, 33.0s), data: v11 pkls (v12 pkl not mounted)
+R2 cross-config transfer (C1 successful pairs, no retraining):
+ train banking_roberta -> test clinc_bert: anchored-11 0.872 [0.814-0.925] TPR5 0.450 TPR10 0.600 n60 ; generic-7 0.601 [0.511-0.690] TPR5 0.050 TPR10 0.250
+ train clinc_bert -> test banking_roberta: anchored-11 0.878 [0.824-0.929] TPR5 0.549 TPR10 0.676 n71 ; generic-7 0.590 [0.506-0.673] TPR5 0.141 TPR10 0.268
+R3 online detection (per-round prefix features, grouped CV) + anchor-locked routing from round after flag:
+ banking_roberta C1: no defence 0.473 (benign 0.213). FPR5.3%: attack flagged 0.333, success 0.447; FPR10%: flagged 0.487, success 0.433. benign flagged with off-anchor pred: 7 / 14
+   lazy prescreen round1: keep90% succ -> benign trigger 0.547, all attacks 0.773; keep95% -> 0.640, 0.853
+ banking_roberta C0: no defence 0.227. FPR5.3%: flagged 0.573, success 0.193; FPR10%: flagged 0.627, success 0.187; off 8/15
+   lazy: keep90 -> 0.293, 0.607; keep95 -> 0.660, 0.887
+ clinc_bert C1: no defence 0.400 (benign 0.113). FPR5.3%: flagged 0.347, success 0.360; FPR10%: flagged 0.473, success 0.333; off 8/14
+   lazy: keep90 -> 0.380, 0.727; keep95 -> 0.680, 0.873
+ clinc_bert C0: no defence 0.207. FPR5.3%: flagged 0.487, success 0.173; FPR10%: flagged 0.573, success 0.173; off 8/15
+   lazy: keep90 -> 0.247, 0.700; keep95 -> 0.327, 0.753
+Runtime (local sandbox, Intel Xeon 2.1GHz, 2 CPUs, Python 3.13): 30-message campaign feature recomputation 0.163 ms (77 classes) / 0.191 ms (150); LR scoring 0.22 ms; state 9.3 KB / 18.2 KB float32 per campaign

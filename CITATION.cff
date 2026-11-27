@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "AgentLoop: code and data for LLM rewrite attacks on intent classifiers versus benign paraphrasing"
+authors:
+  - family-names: Raj
+    given-names: Saksham
+    orcid: "https://orcid.org/0009-0007-0067-1575"
+    affiliation: "Vellore Institute of Technology"
+  - family-names: "C A"
+    given-names: Yogaraja
+    affiliation: "Vellore Institute of Technology"
+repository-code: "https://github.com/Saksham2507/agentloop-array"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-27"
