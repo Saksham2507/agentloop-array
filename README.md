@@ -1,5 +1,7 @@
 # AgentLoop: LLM rewrite attacks on intent classifiers versus benign paraphrasing
 
+[![DOI](https://zenodo.org/badge/github/1474189516.svg)](https://doi.org/10.5281/zenodo.24582548)
+
 Code, analysis scripts, human-evaluation data and logged results for the manuscript
 "AgentLoop" (Saksham Raj, Yogaraja C A; Vellore Institute of Technology), submitted to *Array*.
 
@@ -30,6 +32,10 @@ bert-base-uncased, the two NLI cross-encoders) are downloaded from the Hugging F
 
 Per-seed campaign records (queries, victim probabilities, NLI and judge scores) are written by each
 script as `agentloop_v1x_<config>.pkl`; they are attached to the GitHub releases of this repository as they are uploaded.
+
+## Citation
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.24582548 (all versions; v1.0.0 is https://doi.org/10.5281/zenodo.24582549).
 
 ## Licence
 
