@@ -1,0 +1,12 @@
+{
+  "title": "AgentLoop: code and data for LLM rewrite attacks on intent classifiers versus benign paraphrasing",
+  "description": "Experiment scripts, analysis scripts, human-evaluation data (261 sampled pairs, 59 single-annotator ratings) and logged results for the AgentLoop study, which measures LLM rewrite attacks on Banking77 and CLINC150 intent classifiers against a matched benign-paraphrase baseline and shows that an attacker-side NLI validator over-accepts the attacker's own rewrites.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Raj, Saksham", "affiliation": "Vellore Institute of Technology", "orcid": "0009-0007-0067-1575"},
+    {"name": "C A, Yogaraja", "affiliation": "Vellore Institute of Technology"}
+  ],
+  "keywords": ["adversarial NLP", "intent classification", "LLM security", "paraphrase", "natural language inference", "Banking77", "CLINC150"],
+  "version": "1.0.0"
+}

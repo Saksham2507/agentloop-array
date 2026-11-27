@@ -29,7 +29,7 @@ bert-base-uncased, the two NLI cross-encoders) are downloaded from the Hugging F
 `AL_MOCK=1 AL_SEEDS=10 python <script>` runs a small CPU smoke test with random models.
 
 Per-seed campaign records (queries, victim probabilities, NLI and judge scores) are written by each
-script as `agentloop_v1x_<config>.pkl`; they are released as assets of the tagged release.
+script as `agentloop_v1x_<config>.pkl`; they are attached to the GitHub releases of this repository as they are uploaded.
 
 ## Licence
 
